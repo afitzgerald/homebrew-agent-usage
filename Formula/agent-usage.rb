@@ -1,9 +1,9 @@
 class AgentUsage < Formula
   desc "Tracks Claude Code usage and writes it to a file any app can read"
   homepage "https://github.com/afitzgerald/agent-usage"
-  url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.9/agent-usage-v0.1.9.zip"
-  version "0.1.9"
-  sha256 "8cd241703d548dff234b6a846ac228115d14c5d069be92e9864ad013cf451086"
+  url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.10/agent-usage-v0.1.10.zip"
+  version "0.1.10"
+  sha256 "ca3379a7d59b2e57d148c2b87ed0f12850bb778fb356c09ba506f4a92df17b7b"
   license "MIT"
 
   depends_on macos: :sonoma
