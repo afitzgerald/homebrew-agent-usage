@@ -1,30 +1,30 @@
 class AgentUsage < Formula
   desc "Tracks Claude Code usage and writes it to a file any app can read"
   homepage "https://github.com/afitzgerald/agent-usage"
-  version "0.1.12"
+  version "0.1.13"
   license "MIT"
 
   # The macOS zip is one universal binary; brew wants the url per CPU.
   on_macos do
     depends_on macos: :sonoma
     on_intel do
-      url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.12/agent-usage-v0.1.12.zip"
-      sha256 "5a8c7074af271dedf8d2dfbac75229de6b3519be0e012518848bb8774ff3929c"
+      url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.13/agent-usage-v0.1.13.zip"
+      sha256 "9970dc329c3d2ab3b92154092209a16c1cb128de444a631b633071f8011ca63c"
     end
     on_arm do
-      url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.12/agent-usage-v0.1.12.zip"
-      sha256 "5a8c7074af271dedf8d2dfbac75229de6b3519be0e012518848bb8774ff3929c"
+      url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.13/agent-usage-v0.1.13.zip"
+      sha256 "9970dc329c3d2ab3b92154092209a16c1cb128de444a631b633071f8011ca63c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.12/agent-usage-v0.1.12-linux-x86_64.tar.gz"
-      sha256 "3ef394e0132172c2c48af2e0e52a2967339497c2cfa7c0786282a271adf2c4fc"
+      url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.13/agent-usage-v0.1.13-linux-x86_64.tar.gz"
+      sha256 "60c838c3d90302c054e90befa26a8efa9d06a783711aa0730f86d38272126868"
     end
     on_arm do
-      url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.12/agent-usage-v0.1.12-linux-aarch64.tar.gz"
-      sha256 "7be3c23777b368a3ab7fc04c29c2a078cbb92bc75dc277912b411b42a237c958"
+      url "https://github.com/afitzgerald/agent-usage/releases/download/v0.1.13/agent-usage-v0.1.13-linux-aarch64.tar.gz"
+      sha256 "de5559b8e241cb834e4e21a21ef8f37af7b29757d02c6bc652aa1366e5ccf3d7"
     end
   end
 
